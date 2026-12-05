@@ -85,8 +85,8 @@
    ]
   },
   "DownloadURLs": {
-   "linux_x86_64": "https://github.com/AnthonyMichaelTDM/zoraxy-blocklist-import-plugin/releases/latest/download/zoraxy-blocklist-manager-x86_64-unknown-linux-musl.tar.xz",
-   "windows_x86_64": "https://github.com/AnthonyMichaelTDM/zoraxy-blocklist-import-plugin/releases/latest/download/zoraxy-blocklist-manager-x86_64-pc-windows-msvc.zip"
+   "linux_amd64": "https://github.com/AnthonyMichaelTDM/zoraxy-blocklist-import-plugin/releases/latest/download/zoraxy-blocklist-manager-x86_64-unknown-linux-musl.tar.xz",
+   "windows_amd64": "https://github.com/AnthonyMichaelTDM/zoraxy-blocklist-import-plugin/releases/latest/download/zoraxy-blocklist-manager-x86_64-pc-windows-msvc.zip"
   }
  },
  {
