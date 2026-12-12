@@ -707,6 +707,54 @@
   }
  },
  {
+  "IconPath": "https://raw.githubusercontent.com/rune-o/LogGuard/refs/heads/main/icon.png",
+  "PluginIntroSpect": {
+   "id": "pm.rune.zoraxy.logguard",
+   "name": "Log Guard",
+   "author": "Rune",
+   "author_contact": "https://github.com/rune-o",
+   "description": "Scans Zoraxy's access log for suspicious clients and can block them live at the proxy edge, in real time, before requests reach your origin servers.",
+   "url": "https://github.com/rune-o/LogGuard",
+   "type": 0,
+   "version_major": 2,
+   "version_minor": 1,
+   "version_patch": 0,
+   "static_capture_paths": null,
+   "static_capture_ingress": "",
+   "dynamic_capture_sniff": "/d_sniff",
+   "dynamic_capture_ingress": "/d_capture",
+   "ui_path": "/",
+   "subscription_path": "",
+   "subscriptions_events": null,
+   "permitted_api_endpoints": [
+    {
+     "endpoint": "/plugin/api/blacklist/ip/add",
+     "method": "POST",
+     "reason": "Add a detected bad-actor IP to Zoraxy's live blacklist immediately, without requiring a restart"
+    },
+    {
+     "endpoint": "/plugin/api/blacklist/list",
+     "method": "GET",
+     "reason": "Check whether an IP is already blacklisted, and show the current blacklist size in the UI"
+    },
+    {
+     "endpoint": "/plugin/api/blacklist/ip/remove",
+     "method": "POST",
+     "reason": "Let the operator search for and unblock a specific IP from the UI"
+    }
+   ]
+  },
+  "DownloadURLs": {
+   "linux_386": "https://github.com/rune-o/LogGuard/releases/latest/download/logguard_linux_386",
+   "linux_amd64": "https://github.com/rune-o/LogGuard/releases/latest/download/logguard_linux_amd64",
+   "linux_arm": "https://github.com/rune-o/LogGuard/releases/latest/download/logguard_linux_arm",
+   "linux_arm64": "https://github.com/rune-o/LogGuard/releases/latest/download/logguard_linux_arm64",
+   "linux_mipsle": "https://github.com/rune-o/LogGuard/releases/latest/download/logguard_linux_mipsle",
+   "linux_riscv64": "https://github.com/rune-o/LogGuard/releases/latest/download/logguard_linux_riscv64",
+   "windows_amd64": "https://github.com/rune-o/LogGuard/releases/latest/download/logguard_windows_amd64.exe"
+  }
+ },
+ {
   "IconPath": "https://raw.githubusercontent.com/reptil1990/zoraxy-prometheus-exporter/refs/heads/main/icon.png",
   "PluginIntroSpect": {
    "id": "prometheus-exporter",
