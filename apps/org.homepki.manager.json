@@ -1,0 +1,9 @@
+{
+  "repo_url": "https://github.com/agentkc/homepki-manager",
+  "author": "Home, INC.",
+  "contact": "https://github.com/agentkc/homepki-manager/issues",
+  "min_zoraxy_version": "3.3.5",
+  "artifact_names": {
+    "linux_amd64": "homepkimanager_linux_amd64"
+  }
+}
