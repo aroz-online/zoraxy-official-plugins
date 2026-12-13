@@ -659,6 +659,32 @@
   }
  },
  {
+  "IconPath": "",
+  "PluginIntroSpect": {
+   "id": "org.homepki.manager",
+   "name": "HomePKI Manager",
+   "author": "Home, INC.",
+   "author_contact": "",
+   "description": "Read-only TLS certificate inventory developer preview",
+   "url": "",
+   "type": 1,
+   "version_major": 0,
+   "version_minor": 7,
+   "version_patch": 0,
+   "static_capture_paths": null,
+   "static_capture_ingress": "",
+   "dynamic_capture_sniff": "",
+   "dynamic_capture_ingress": "",
+   "ui_path": "/",
+   "subscription_path": "",
+   "subscriptions_events": null,
+   "permitted_api_endpoints": []
+  },
+  "DownloadURLs": {
+   "linux_amd64": "https://github.com/agentkc/homepki-manager/releases/download/v0.7.0-preview/homepkimanager_linux_amd64"
+  }
+ },
+ {
   "IconPath": "https://raw.githubusercontent.com/IloveeCobrakai/zoraxy-path-access-control/refs/heads/main/icon.png",
   "PluginIntroSpect": {
    "id": "path-access-control",
