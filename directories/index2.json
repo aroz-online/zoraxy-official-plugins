@@ -212,18 +212,18 @@
   }
  },
  {
-  "IconPath": "https://raw.githubusercontent.com/MiranoVerhoef/Zoraxy-Relay/refs/heads/main/icon.png",
+  "IconPath": "https://raw.githubusercontent.com/BlameTheDNS/Zoraxy-Relay/refs/heads/main/icon.png",
   "PluginIntroSpect": {
    "id": "com.miranoverhoef.zoraxy-relay",
    "name": "Zoraxy Relay",
    "author": "Mirano Verhoef",
    "author_contact": "https://github.com/MiranoVerhoef",
    "description": "Secure self-hosted relay for Zoraxy with automated routing, redundant connectors, service health monitoring, and TLS controls.",
-   "url": "https://github.com/MiranoVerhoef/Zoraxy-Relay",
+   "url": "https://github.com/BlameTheDNS/Zoraxy-Relay",
    "type": 1,
    "version_major": 2,
    "version_minor": 0,
-   "version_patch": 3,
+   "version_patch": 4,
    "static_capture_paths": null,
    "static_capture_ingress": "",
    "dynamic_capture_sniff": "",
@@ -270,13 +270,13 @@
    ]
   },
   "DownloadURLs": {
-   "linux_386": "https://github.com/MiranoVerhoef/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_386",
-   "linux_amd64": "https://github.com/MiranoVerhoef/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_amd64",
-   "linux_arm": "https://github.com/MiranoVerhoef/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_arm",
-   "linux_arm64": "https://github.com/MiranoVerhoef/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_arm64",
-   "linux_mipsle": "https://github.com/MiranoVerhoef/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_mipsle",
-   "linux_riscv64": "https://github.com/MiranoVerhoef/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_riscv64",
-   "windows_amd64": "https://github.com/MiranoVerhoef/Zoraxy-Relay/releases/latest/download/zoraxy-relay_windows_amd64.exe"
+   "linux_386": "https://github.com/BlameTheDNS/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_386",
+   "linux_amd64": "https://github.com/BlameTheDNS/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_amd64",
+   "linux_arm": "https://github.com/BlameTheDNS/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_arm",
+   "linux_arm64": "https://github.com/BlameTheDNS/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_arm64",
+   "linux_mipsle": "https://github.com/BlameTheDNS/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_mipsle",
+   "linux_riscv64": "https://github.com/BlameTheDNS/Zoraxy-Relay/releases/latest/download/zoraxy-relay_linux_riscv64",
+   "windows_amd64": "https://github.com/BlameTheDNS/Zoraxy-Relay/releases/latest/download/zoraxy-relay_windows_amd64.exe"
   }
  },
  {
