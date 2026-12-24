@@ -132,7 +132,7 @@
    "url": "https://github.com/Braedach/zoraxy-cloudflare-waf",
    "type": 1,
    "version_major": 0,
-   "version_minor": 4,
+   "version_minor": 5,
    "version_patch": 0,
    "static_capture_paths": null,
    "static_capture_ingress": "",
