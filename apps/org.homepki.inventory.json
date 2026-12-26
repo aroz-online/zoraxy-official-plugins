@@ -1,0 +1,9 @@
+{
+  "repo_url": "https://github.com/agentkc/homepki-inventory",
+  "author": "Home, INC.",
+  "contact": "https://github.com/agentkc/homepki-inventory/issues",
+  "min_zoraxy_version": "3.3.5",
+  "artifact_names": {
+    "linux_amd64": "homepkiinventory_linux_amd64"
+  }
+}
