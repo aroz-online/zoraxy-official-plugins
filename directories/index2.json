@@ -661,6 +661,32 @@
  {
   "IconPath": "",
   "PluginIntroSpect": {
+   "id": "org.homepki.inventory",
+   "name": "HomePKI Inventory",
+   "author": "Home, INC.",
+   "author_contact": "",
+   "description": "Read-only TLS and certificate authority inventory developer preview",
+   "url": "https://github.com/agentkc/homepki-inventory",
+   "type": 1,
+   "version_major": 0,
+   "version_minor": 8,
+   "version_patch": 0,
+   "static_capture_paths": null,
+   "static_capture_ingress": "",
+   "dynamic_capture_sniff": "",
+   "dynamic_capture_ingress": "",
+   "ui_path": "/",
+   "subscription_path": "",
+   "subscriptions_events": null,
+   "permitted_api_endpoints": []
+  },
+  "DownloadURLs": {
+   "linux_amd64": "https://github.com/agentkc/homepki-inventory/releases/download/v0.8.0-preview/homepkiinventory_linux_amd64"
+  }
+ },
+ {
+  "IconPath": "",
+  "PluginIntroSpect": {
    "id": "org.homepki.manager",
    "name": "HomePKI Manager",
    "author": "Home, INC.",
