@@ -133,7 +133,7 @@
    "type": 0,
    "version_major": 0,
    "version_minor": 6,
-   "version_patch": 1,
+   "version_patch": 2,
    "static_capture_paths": null,
    "static_capture_ingress": "",
    "dynamic_capture_sniff": "/sniff",
