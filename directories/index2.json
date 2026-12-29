@@ -348,8 +348,8 @@
    "url": "https://github.com/reptil1990/zoraxy-dns-resolver",
    "type": 1,
    "version_major": 0,
-   "version_minor": 3,
-   "version_patch": 7,
+   "version_minor": 4,
+   "version_patch": 0,
    "static_capture_paths": null,
    "static_capture_ingress": "",
    "dynamic_capture_sniff": "",
@@ -450,8 +450,8 @@
    "url": "https://github.com/driin0/zoraxy-fqdn-whitelist-sync",
    "type": 1,
    "version_major": 1,
-   "version_minor": 2,
-   "version_patch": 1,
+   "version_minor": 3,
+   "version_patch": 0,
    "static_capture_paths": null,
    "static_capture_ingress": "",
    "dynamic_capture_sniff": "",
@@ -468,17 +468,17 @@
     {
      "endpoint": "/plugin/api/whitelist/list",
      "method": "GET",
-     "reason": "Read the current whitelist to reconcile, and to recover the last authorised addresses and ranges after a restart"
+     "reason": "Read the current whitelist to reconcile, to recover the last authorised addresses and ranges after a restart, and to show every entry of a rule, country entries included, in the rule view"
     },
     {
      "endpoint": "/plugin/api/whitelist/ip/add",
      "method": "POST",
-     "reason": "Add resolved FQDN addresses and published CDN provider ranges to the whitelist"
+     "reason": "Add resolved FQDN addresses, published CDN provider ranges, and static addresses configured in the plugin to the whitelist, rewrite the marker of a plugin entry to name the source that now wants it, and, when an administrator asks in the panel, rewrite the comment of an existing entry to adopt it as a plugin static or hand it back"
     },
     {
      "endpoint": "/plugin/api/whitelist/ip/remove",
      "method": "POST",
-     "reason": "Remove addresses and ranges that are no longer authorised, and entries left in a legacy format"
+     "reason": "Remove addresses and ranges that are no longer authorised, including statics removed in the plugin, and entries left in a legacy format"
     }
    ]
   },
